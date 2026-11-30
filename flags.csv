@@ -1,0 +1,38 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S01,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S01,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S01,metadata,,,GPS reports invalid navigation fixes,keep,14 GPRMC sentence(s) had status other than A; review GPS reliability.
+S02,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S02,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S02,metadata,,,GPS reports invalid navigation fixes,keep,18 GPRMC sentence(s) had status other than A; review GPS reliability.
+S03,temp_c,2025-03-12 03:40,2025-04-08 09:50,Physically implausible value,exclude,2 value(s) outside broad screening range -60 to 60; verify sensor and units.
+S03,temp_c,2025-03-18 06:10,2025-03-21 14:00,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S03,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S03,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S03,temp_c,2025-03-05 14:20,2025-04-08 10:00,Large one-interval change,keep,"Change exceeded a broad review threshold of 12; weather can change rapidly, so inspect context before excluding."
+S03,metadata,,,GPS reports invalid navigation fixes,keep,13 GPRMC sentence(s) had status other than A; review GPS reliability.
+S04,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S04,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S04,metadata,,,GPS reports invalid navigation fixes,keep,26 GPRMC sentence(s) had status other than A; review GPS reliability.
+S05,rh_pct,2025-03-07 12:10,2025-03-11 00:00,Physically implausible value,exclude,451 value(s) outside broad screening range 0 to 100; verify sensor and units.
+S05,rh_pct,2025-03-08 03:20,2025-03-30 06:40,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S05,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S05,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S05,metadata,,,GPS reports invalid navigation fixes,keep,25 GPRMC sentence(s) had status other than A; review GPS reliability.
+S06,metadata,2025-03-24 10:10,2025-03-24 16:00,Duplicate timestamps,exclude,72 rows share timestamps; inspect before aggregation.
+S06,rh_pct,2025-03-29 23:00,2025-03-30 01:10,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S06,rain_mm,2025-03-01 00:10,2025-04-11 17:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S06,ghi_wm2,2025-03-01 01:40,2025-04-11 05:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S06,temp_c,2025-03-24 10:10,2025-03-24 14:30,Large one-interval change,keep,"Change exceeded a broad review threshold of 12; weather can change rapidly, so inspect context before excluding."
+S06,pressure_hpa,2025-03-24 10:10,2025-03-24 13:30,Large one-interval change,keep,"Change exceeded a broad review threshold of 8; weather can change rapidly, so inspect context before excluding."
+S06,metadata,,,GPS reports invalid navigation fixes,keep,18 GPRMC sentence(s) had status other than A; review GPS reliability.
+S07,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S07,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S07,metadata,,,GPS reports invalid navigation fixes,keep,24 GPRMC sentence(s) had status other than A; review GPS reliability.
+S08,metadata,2025-04-05 00:00,2025-04-05 23:50,Duplicate timestamps,exclude,288 rows share timestamps; inspect before aggregation.
+S08,all,2025-03-16 13:50,2025-03-18 01:40,Logging gap,exclude,Observed interval is 2150 minutes; expected about 10 minutes.
+S08,rh_pct,2025-04-05 19:00,2025-04-05 19:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S08,rain_mm,2025-03-01 00:10,2025-04-11 23:50,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S08,ghi_wm2,2025-03-01 01:40,2025-04-11 11:30,Possible sensor flatline,keep,"Repeated identical values for at least 12 consecutive records; could be a stable condition, so retain pending inspection."
+S08,temp_c,2025-03-18 01:40,2025-03-18 01:40,Large one-interval change,keep,"Change exceeded a broad review threshold of 12; weather can change rapidly, so inspect context before excluding."
+S08,metadata,,,GPS reports invalid navigation fixes,keep,22 GPRMC sentence(s) had status other than A; review GPS reliability.
