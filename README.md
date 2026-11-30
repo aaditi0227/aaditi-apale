@@ -1,6 +1,6 @@
 ﻿Aaditi Apale
 Email: aaditiapale2004@gmail.com
-Video: PENDING
+Video: https://drive.google.com/file/d/16EDLfydgbcizD500U9KKFbp9Wz70Rjkg/view?usp=drive_link
 Run: python checker.py data_pack
 
 College Email: 1272250538@mitwpu.edu.in
